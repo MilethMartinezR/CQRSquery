@@ -1,0 +1,7 @@
+edu\uptc\swii\cqrsquery\service\CustomerEventConsumer.class
+edu\uptc\swii\cqrsquery\controller\CustomerQueryController.class
+edu\uptc\swii\cqrsquery\repository\CustomerRepository.class
+edu\uptc\swii\cqrsquery\service\CustomerService.class
+edu\uptc\swii\cqrsquery\model\Customer.class
+edu\uptc\swii\cqrsquery\utils\JsonUtils.class
+edu\uptc\swii\cqrsquery\CqrsqueryApplication.class

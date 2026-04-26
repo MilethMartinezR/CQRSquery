@@ -1,0 +1,7 @@
+C:\Users\milet\cqrsquery\src\main\java\edu\uptc\swii\cqrsquery\controller\CustomerQueryController.java
+C:\Users\milet\cqrsquery\src\main\java\edu\uptc\swii\cqrsquery\CqrsqueryApplication.java
+C:\Users\milet\cqrsquery\src\main\java\edu\uptc\swii\cqrsquery\model\Customer.java
+C:\Users\milet\cqrsquery\src\main\java\edu\uptc\swii\cqrsquery\repository\CustomerRepository.java
+C:\Users\milet\cqrsquery\src\main\java\edu\uptc\swii\cqrsquery\service\CustomerEventConsumer.java
+C:\Users\milet\cqrsquery\src\main\java\edu\uptc\swii\cqrsquery\service\CustomerService.java
+C:\Users\milet\cqrsquery\src\main\java\edu\uptc\swii\cqrsquery\utils\JsonUtils.java
